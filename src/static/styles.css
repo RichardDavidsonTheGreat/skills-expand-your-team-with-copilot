@@ -32,6 +32,47 @@
   --info-light: #d1ecf1;
 }
 
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --primary: #adbaff;
+  --primary-light: #5366b4;
+  --primary-dark: #7588dc;
+  --background: #151821;
+  --surface: #222734;
+  --text-primary: #f0f1f5;
+  --text-secondary: #c1c6d2;
+  --border: #495163;
+  --border-light: #363e4e;
+  --border-focus: #758199;
+  --success: #8edc94;
+  --success-light: #193b28;
+  --warning: #ffca70;
+  --warning-light: #4a3818;
+  --error: #ff9a9a;
+  --error-light: #4b262c;
+  --info: #a4dce6;
+  --info-light: #1c3e47;
+}
+
+:root[data-theme="dark"] header {
+  background-color: #202b59;
+}
+
+:root[data-theme="dark"] button:not(.icon-button):not(#logout-button) {
+  background-color: #344583;
+}
+
+:root[data-theme="dark"] .category-filter:not(.active),
+:root[data-theme="dark"] .day-filter:not(.active),
+:root[data-theme="dark"] .time-filter:not(.active) {
+  background-color: var(--background);
+}
+
+:root[data-theme="dark"] input {
+  background-color: var(--background);
+  color: var(--text-primary);
+}
+
 * {
   box-sizing: border-box;
   margin: 0;
@@ -52,7 +93,7 @@ body {
 
 header {
   text-align: center;
-  padding: 12px 0;
+  padding: 50px 0 12px;
   margin-bottom: 15px;
   background-color: var(--primary);
   color: var(--primary-text);
@@ -617,6 +658,9 @@ footer {
   position: absolute;
   top: 10px;
   right: 15px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
 }
 
 #user-status {
